@@ -1,0 +1,27 @@
+[
+  {
+    "id": "P1",
+    "title": "Billing dispute",
+    "text": "Customers may raise a billing dispute through the fictional app help section or support channel. A disputed amount is reviewed; payment is not automatically reversed. Do not promise a refund before review."
+  },
+  {
+    "id": "P2",
+    "title": "Network troubleshooting",
+    "text": "For connectivity issues, restart the device, check coverage settings, and record the affected location and time. Persistent issues should be escalated to network support."
+  },
+  {
+    "id": "P3",
+    "title": "Recharge not reflected",
+    "text": "If a recharge is not reflected, verify the transaction reference and allow a fictional processing window of up to 30 minutes. If still missing, raise a recharge investigation."
+  },
+  {
+    "id": "P4",
+    "title": "Fibre service appointment",
+    "text": "For home-fibre faults, capture router status lights and preferred callback window. Route unresolved line faults to fibre support."
+  },
+  {
+    "id": "P5",
+    "title": "Account security",
+    "text": "Never ask for passwords, one-time passcodes, full payment-card details or account recovery secrets. Use the approved secure channel."
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "feature_rows": 1200,
+  "foreign_key_violations": 0,
+  "normalized_source_rows": 10178,
+  "plan_summary": [
+    {
+      "avg_bill": 199.0,
+      "plan": "Basic",
+      "subscribers": 329
+    },
+    {
+      "avg_bill": 999.0,
+      "plan": "Fibre",
+      "subscribers": 289
+    },
+    {
+      "avg_bill": 399.0,
+      "plan": "Smart",
+      "subscribers": 296
+    },
+    {
+      "avg_bill": 699.0,
+      "plan": "Unlimited",
+      "subscribers": 286
+    }
+  ],
+  "sqlite_integrity": "ok",
+  "subscriber_rows": 1200,
+  "ticket_rows": 1778,
+  "ticket_status_counts": [
+    {
+      "count": 297,
+      "status": "open"
+    },
+    {
+      "count": 1481,
+      "status": "resolved"
+    }
+  ],
+  "usage_rows": 7200
+}

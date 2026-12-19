@@ -1,0 +1,24 @@
+{
+  "high_vs_low_two_proportion_test": {
+    "high_n": 196,
+    "high_rate": 0.92347,
+    "low_n": 708,
+    "low_rate": 0.71751,
+    "p_value": 0.0,
+    "z": 5.9934
+  },
+  "method_note": "Large-sample normal approximations; association is not causation.",
+  "observed_rate": 0.79811,
+  "one_sided_test_H0_p_0_90_H1_p_below_0_90": {
+    "p_value": 0.0,
+    "z": -13.0704
+  },
+  "resolved_ticket_count": 1481,
+  "sla_definition": "resolved within 48 hours",
+  "target_rate": 0.9,
+  "wilson_95_ci": [
+    0.77691,
+    0.81777
+  ],
+  "within_48h_count": 1182
+}

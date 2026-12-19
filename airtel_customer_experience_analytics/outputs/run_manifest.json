@@ -1,0 +1,28 @@
+{
+  "project": "Airtel synthetic customer experience analytics",
+  "snapshot_end": "2026-10-31",
+  "python": "3.13.14",
+  "stages": [
+    "generate_data",
+    "part_a",
+    "part_b",
+    "part_c",
+    "part_d",
+    "part_e"
+  ],
+  "outputs": [
+    "airtel_analytics.sqlite",
+    "churn_scores.csv",
+    "clean_subscribers.csv",
+    "clean_tickets.csv",
+    "clean_usage.csv",
+    "features.csv",
+    "part_a_quality.json",
+    "part_b_metrics.json",
+    "part_c_statistics.json",
+    "part_d_metrics.json",
+    "part_e_metrics.json",
+    "priority_queue.csv",
+    "run_manifest.json"
+  ]
+}

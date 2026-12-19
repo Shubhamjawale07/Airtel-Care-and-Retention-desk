@@ -1,0 +1,22 @@
+{
+  "api": {
+    "pages": 22,
+    "requests": 23,
+    "retries": 1,
+    "simulated_429": 1
+  },
+  "snapshot_end": "2026-10-31",
+  "subscribers": {
+    "accepted": 1200,
+    "duplicates": 1,
+    "raw": 1202,
+    "rejected": 1
+  },
+  "tickets": {
+    "accepted": 1778,
+    "duplicates": 0,
+    "raw": 2102,
+    "rejected": 324
+  },
+  "usage_rows": 7200
+}

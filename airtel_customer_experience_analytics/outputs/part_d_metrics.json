@@ -1,0 +1,82 @@
+{
+  "cost_assumptions_inr": {
+    "false_negative": 1500,
+    "false_positive": 250
+  },
+  "features": [
+    "monthly_bill",
+    "tenure_months",
+    "auto_pay",
+    "complaints_90d",
+    "late_payments_6m",
+    "avg_data_gb",
+    "total_data_gb",
+    "tickets_90d",
+    "open_tickets",
+    "plan"
+  ],
+  "leakage_audit": {
+    "blocked_fields": [
+      "churned_next_month",
+      "churn_date",
+      "cancelled_at",
+      "post_churn_reason"
+    ],
+    "label_in_features": false,
+    "status": "PASS",
+    "used_fields": [
+      "monthly_bill",
+      "tenure_months",
+      "auto_pay",
+      "complaints_90d",
+      "late_payments_6m",
+      "avg_data_gb",
+      "total_data_gb",
+      "tickets_90d",
+      "open_tickets",
+      "plan"
+    ]
+  },
+  "majority_baseline_test_accuracy": 0.7625,
+  "model": "standard-library logistic regression",
+  "selected_threshold": 0.2,
+  "split": {
+    "test": 240,
+    "train": 720,
+    "validation": 240
+  },
+  "test_at_selected_threshold": {
+    "accuracy": 0.6208,
+    "cost_inr": 46500,
+    "f1": 0.4551,
+    "fn": 19,
+    "fp": 72,
+    "precision": 0.3455,
+    "recall": 0.6667,
+    "tn": 111,
+    "tp": 38
+  },
+  "threshold_selection": "minimum validation cost across thresholds 0.05\u20130.95 in 0.05 steps",
+  "validation_selected_threshold": {
+    "accuracy": 0.6042,
+    "cost_inr": 43750,
+    "f1": 0.3262,
+    "fn": 16,
+    "fp": 79,
+    "precision": 0.2255,
+    "recall": 0.5897,
+    "tn": 122,
+    "tp": 23
+  },
+  "validation_threshold_0_50": {
+    "accuracy": 0.8417,
+    "cost_inr": 57000,
+    "f1": 0.05,
+    "fn": 38,
+    "fp": 0,
+    "precision": 1.0,
+    "recall": 0.0256,
+    "tn": 201,
+    "tp": 1
+  }
+}
